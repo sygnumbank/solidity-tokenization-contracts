@@ -1,0 +1,26 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["dependencies"]
+test = "."
+cache_path = "cache"
+
+no_match_coverage = "(.*\\.t\\.sol)|(tests\\/.*\\.sol)|(/.*Mock\\.sol)"
+
+solc_version = "0.8.30"
+evm_version = "prague"
+optimizer = true
+optimizer_runs = 300
+
+# Remappings
+remappings = [
+    "apps/UUPSProxy/contracts/=libs/UUPSProxy/contracts/",
+    "apps/UUPSProxy/tests/=libs/UUPSProxy/tests/",
+    "apps/tokenization/SygFactory/interfaces/=libs/tokenization/SygFactory/interfaces/",
+    "forge-std-1.9.4/=dependencies/forge-std-1.9.4/src/",
+    "forge-std/=dependencies/forge-std-1.9.4/src/",
+]
+
+# Dependencies
+[dependencies]
+forge-std = "1.9.4"
