@@ -41,5 +41,10 @@ Role updates made through the token are written to its custom group, so they nee
 
 ## Build and test
 
-- In the monorepo: `npm run test -- --appName SygToken`
-- In an export: `forge soldeer install`, then `forge test` (in a bundle: `forge test --match-path 'SygToken/**'`)
+```sh
+forge soldeer install
+forge build
+forge test
+```
+
+When this folder is part of a repository with other contracts, run these commands from the repository root and select this contract's tests with `forge test --match-path 'SygToken/**'`.

@@ -37,5 +37,10 @@ Tokens (TOKEN role) also call `updateTokenUser`, `blacklistTokenUser`, `updateMi
 
 ## Build and test
 
-- In the monorepo: `npm run test -- --appName SygFactory`
-- In an export: `forge soldeer install`, then `forge test` (in a bundle: `forge test --match-path 'SygFactory/**'`)
+```sh
+forge soldeer install
+forge build
+forge test
+```
+
+When this folder is part of a repository with other contracts, run these commands from the repository root and select this contract's tests with `forge test --match-path 'SygFactory/**'`.

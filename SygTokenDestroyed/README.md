@@ -15,5 +15,10 @@ Balances stay in storage but can no longer be read or moved. No initialization i
 
 ## Build and test
 
-- In the monorepo: `npm run test -- --appName SygTokenDestroyed`
-- In an export: `forge soldeer install`, then `forge test` (in a bundle: `forge test --match-path 'SygTokenDestroyed/**'`)
+```sh
+forge soldeer install
+forge build
+forge test
+```
+
+When this folder is part of a repository with other contracts, run these commands from the repository root and select this contract's tests with `forge test --match-path 'SygTokenDestroyed/**'`.
