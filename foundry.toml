@@ -15,6 +15,7 @@ optimizer_runs = 300
 # Remappings
 remappings = [
     "apps/UUPSProxy/contracts/=libs/UUPSProxy/contracts/",
+    "apps/UUPSProxy/tests/=libs/UUPSProxy/tests/",
     "apps/tokenization/SygFactory/=SygFactory/",
     "apps/tokenization/SygToken/=SygToken/",
     "apps/tokenization/SygTokenDestroyed/=SygTokenDestroyed/",
