@@ -9,13 +9,14 @@ Sygnum tokenization smart contracts, maintained by the [Sygnum](https://www.sygn
 | [`SygToken`](./SygToken) | Upgradeable, pausable ERC20 with role-based permissions, a Chainlink data feed and fund recovery |
 | [`SygTokenDestroyed`](./SygTokenDestroyed) | Implementation for destroyed tokens: not upgradeable, only allows fund recovery |
 
-Each folder is a standalone Foundry project:
+The repository is one Foundry project. [`libs`](./libs) holds the shared libraries the contracts import. Run from
+the repository root:
 
 ```sh
-cd SygToken
 forge soldeer install
 forge build
-forge test
+forge test                              # every contract
+forge test --match-path 'SygToken/**'   # one folder
 ```
 
 ## Mainnet deployments
